@@ -1,14 +1,14 @@
 {
-	"geode": "5.8.1",
+	"geode": "6.0.0",
 	"gd": {
-		"win": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081",
-		"android": "2.2081"
+		"win": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091",
+		"android": "2.2091"
 	},
 	"id": "erymanthus.click_after_frames",
 	"name": "Click After Frames",
-	"version": "v1.0.8",
+	"version": "v1.0.9",
 	"developer": "Erymanthus",
 	"description": "Allows inputs to register after frames. Like mobile or bad mouse, but with more lag and no physics bugs.",
 	"tags": [
